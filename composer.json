@@ -1,0 +1,10 @@
+{
+    "name": "edilson/pdo",
+    "description": "Projeto de estudo",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
